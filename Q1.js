@@ -85,6 +85,89 @@ function assignment(){
         }
     }
     // console.log(i)
+
 }
 assignment()
 
+
+const city1 ='vizag'
+console.log(city1)
+const city2 = 'vizianagaram'
+const connectedCities = city1 +" "+ city2
+console.log(connectedCities)
+
+
+// Array 
+
+const christainCountaries = ["USA","Canada","switzerland"]
+christainCountaries.push("Argentana");   // ["Argentana","Brazil","Engaland"]
+christainCountaries.shift();
+christainCountaries.pop();
+console.log(christainCountaries)
+
+
+//object
+
+const employee ={
+    salary : 250000,
+    name: 'karthik',
+    company: 'vasmi'
+}
+employee.company = 'vasmi group'
+console.log(employee.company)
+
+
+//function
+
+const addNumber = function(a,b){
+    return a+b;
+};
+console.log(addNumber(10,20))
+
+const multiply = (a,b)=>{
+    return a*b
+}
+console.log(multiply(2,3))
+
+
+//higher orderfunction
+
+
+const numbers = [10, 20, 30, 40];
+const result = numbers.map(num=>
+    num*4
+);
+
+console.log(result);
+
+
+//non-primitiva data type
+
+
+
+
+
+var evenNumbers = [2,4,6,8,10]
+var add = function addition(a){
+    return  a +2 ;
+    console.log(add)
+}
+ console.log(add)
+ 
+let king = function(){
+  let name = 'karthik';
+  let age  = 28;
+  console.log(name)
+ console.log(age)
+
+}
+king()
+
+
+var name ='thala'
+ function greet(){
+    var codirector = 'karthik dhoni'
+    console.log(codirector)
+}
+console.log(name)
+greet()
