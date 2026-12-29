@@ -42,3 +42,5 @@ console.log(...items)
 // Used in function parameters	Used in function calls
 // Collects arguments	Expands array values
 // Creates an array	Passes individual values
+
+

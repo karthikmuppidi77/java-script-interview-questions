@@ -52,3 +52,24 @@ function add(p,q,r){
 }
 add(...primeNumbers)
 
+//interview question
+
+let num = [1,2,3]
+let outervalues = [...num,4,5]
+console.log(outervalues)
+
+let GrowingCities = {
+   city1 : 'vizag',
+   city2 : 'surat'
+}
+
+GrowingCities.city3 = 'pune';
+console.log(GrowingCities)
+let extensionGrowinCities = {...GrowingCities,city3:'Ahambadbad'}
+console.log(extensionGrowinCities)
+
+let AutomobileCity = {
+   ...GrowingCities,
+   city4 : 'Vijaywada'
+}
+console.log(AutomobileCity)
