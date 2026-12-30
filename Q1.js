@@ -20,9 +20,9 @@ test()
 
 
   var a1= 'karthik';
-  a = 7
+  a = 7 // reassign
   console.log(a)
-  var a1 = 'karthik dhoni'
+  var a1 = 'karthik dhoni' // redeclartion
   var age = 27;
   var highestMarks = 10;
   var name = 'karthik'
@@ -101,8 +101,8 @@ console.log(connectedCities)
 
 const christainCountaries = ["USA","Canada","switzerland"]
 christainCountaries.push("Argentana");   // ["Argentana","Brazil","Engaland"]
-christainCountaries.shift();
-christainCountaries.pop();
+christainCountaries.shift(); // remove from front side 
+christainCountaries.pop(); // remove from backside
 console.log(christainCountaries)
 
 
@@ -171,3 +171,8 @@ var name ='thala'
 }
 console.log(name)
 greet()
+
+let fruits = ["Apple", "Banana", "Mango", "Orange"];
+let removed = fruits.pop();
+console.log(removed); // Apple
+console.log(fruits);  // ["Banana", "Mango", "Orange"]

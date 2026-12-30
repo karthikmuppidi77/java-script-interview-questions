@@ -28,5 +28,5 @@ console.log(number)
 // Symbol
 
 let id1 = Symbol("karthik");
-let id2 = 'karthik'
+let id2 = Symbol('karthik')
 console.log(id1 === id2)
