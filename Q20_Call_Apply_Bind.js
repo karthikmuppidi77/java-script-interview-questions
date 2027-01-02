@@ -1,33 +1,24 @@
-             let newYearResolution = {
-               resolution1 : 'job',
-               resolutin2  : 'new skills',
-               resolutin3  : 'Abacas',
-               resolutin4  : 'communication',
-               resolutin5  : 'new language',
-               trip        : function(){
-                         let check = this.resolutin2
-                         console.log(check)
-               }
-
-                    }
-                    newYearResolution.trip();
-                  
-
-             let newYearResolution1 = {
-               resolution1 : 'job',
-               resolutin2  : 'new skills',
-               resolutin3  : 'Abacas',
-               resolutin4  : 'communication',
-               resolutin5  : 'new language',
-
-               trip  : function(){
-              
-
-               }
-                                }
+const employee1 = {
+  name : 'karthik',
+  designation : 'mern stack',
 
 
+}
+const employee2 = {
+  name : 'sunitha',
+  designation : 'FE',
+}
+const employee3 = {
+  name : 'Aswin',
+  designation : 'php',
 
+}
+    const role = function(companyName,location){
+    console.log(`my name is ${this.name} and iam ${this.designation} developer.iam working in ${companyName} and he's location is ${location}`)
+  }
 
-console.log(newYearResolution.trip())
-// console.log(target.skills())
+role.call(employee1,'vasmigroup','visakhapatnam')
+role.apply(employee2,['vasmi group','visakhapatnam'])
+role.call(employee3,'infosys','hyderabad')
+const later = role.bind(employee1,'KR technologoies','srikakulam')
+later()
